@@ -1,7 +1,7 @@
 # Configuration
 - `config.yaml` - Configurations for the Customer Churn predictor pipelines
 
-# Data
+# Data
 ## Raw
 - `telco_customer_churn_data.csv` - Customer Churn dataset
 
