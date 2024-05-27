@@ -7,8 +7,17 @@
 
 # Notebooks
 - `telco_customer_churn_eda.ipynb` - Explore the dataset of Telco Customer Churn in order to uncover patterns in the data and correlation between features/label
+- `telco_customer_churn_model_training.ipynb` - Prepare the dataset Telco Customer Churn in order to research and training the best model for predicting customer churn
 
 # src
+## data_preparation
+### data_preparation
+- `CustomerChurnDataPreparation` - he class implements a Training Data Preparation pipeline, which involves standard data preparation techniques like imputation, normalisation and standardisation.
+
+### data_preparation_utils
+- `build_numerical_data_pipeline_steps` - Build numerical data transformations steps based on the configuration in 'numerical_data_transformations'
+- `build_categorical_data_pipeline_steps` - Build categorical data transformations steps based on the configuration in 'categorical_data_transformations'
+
 ## general_utils
 ### general_utils.py
 - `read_configuration` - Read and return the specified configuration file from the 'configuration' folder
@@ -19,6 +28,14 @@
 - `log_configuration.yaml` - Configurations for the function `src/logging_module/logging_module.get_logger`
 
 # tests
+## conftest.py
+- `fixture_numerical_data_transformations` - Fixture for a Dictionary Numerical Data Transformations
+- `fixture_categorical_data_transformations` - Fixture for a Dictionary Categorical Data Transformations
+
+## test_data_preparation.py
+- `test_build_numerical_data_pipeline_steps` - Test `src.data_preparation.data_preparation_utils.build_numerical_data_pipeline_steps` by checking the correct instance of data pipelines step objects
+- `test_build_categorical_data_pipeline_steps` - Test `src.data_preparation.data_preparation_utils.build_categorical_data_pipeline_steps` by checking the correct instance of data pipelines step objects
+
 ## test_general_utils.py
 - `test_read_configuration` - Test the function `src.general_utils.general_utils.read_configuration` by reading test configuration entries
 - `test_read_configuration_exception` - Test the exceptions to the function `src.general_utils.general_utils.read_configuration`
