@@ -27,10 +27,18 @@
 - `get_logger` - Retrieve a Logger object for logging purposes
 - `log_configuration.yaml` - Configurations for the function `src/logging_module/logging_module.get_logger`
 
+## model_training
+### model_training.py
+- `ModelTrainer` - The class implements a Model Training pipeline, which involves standard model training pipeline bundle, estimator fit and evaluation.
+
+### model_training_utils.py
+- `compute_classification_metrics` - Compute classification metrics
+
 # tests
 ## conftest.py
 - `fixture_numerical_data_transformations` - Fixture for a Dictionary Numerical Data Transformations
 - `fixture_categorical_data_transformations` - Fixture for a Dictionary Categorical Data Transformations
+- `fixture_classification_metrics` - Fixture for classification metrics list
 
 ## test_data_preparation.py
 - `test_build_numerical_data_pipeline_steps` - Test `src.data_preparation.data_preparation_utils.build_numerical_data_pipeline_steps` by checking the correct instance of data pipelines step objects
@@ -43,3 +51,6 @@
 ## test_logging_module.py
 - `test_get_logger` - Test the function `src.logging_module.logging_module.get_logger`
 - `test_read_configuration_exception` - Test the exceptions to the function `src.general_utils.general_utils.read_configuration`
+
+## test_model_training.py
+- `test_compute_classification_metrics` - This function tests the function `src.model_training.model_training_utils.compute_classification_metrics` whether the classification metrics are calculated correctly.
