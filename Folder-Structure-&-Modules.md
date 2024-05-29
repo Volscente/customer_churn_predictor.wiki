@@ -27,6 +27,12 @@
 - `get_logger` - Retrieve a Logger object for logging purposes
 - `log_configuration.yaml` - Configurations for the function `src/logging_module/logging_module.get_logger`
 
+## model_deployment
+### churn_predictor_rest_api.py
+- `load_resources` - Load required resources
+- `predict` - Given a customer_id, predict whether the customer is churn or not.
+
+
 ## model_training
 ### model_training.py
 - `ModelTrainer` - The class implements a Model Training pipeline, which involves standard model training pipeline bundle, estimator fit and evaluation.
