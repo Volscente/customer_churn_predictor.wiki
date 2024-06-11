@@ -46,7 +46,7 @@
 - `fixture_categorical_data_transformations` - Fixture for a Dictionary Categorical Data Transformations
 - `fixture_classification_metrics` - Fixture for classification metrics list
 
-## test_data_preparation.py
+## test_data_preparation.py
 - `test_build_numerical_data_pipeline_steps` - Test `src.data_preparation.data_preparation_utils.build_numerical_data_pipeline_steps` by checking the correct instance of data pipelines step objects
 - `test_build_categorical_data_pipeline_steps` - Test `src.data_preparation.data_preparation_utils.build_categorical_data_pipeline_steps` by checking the correct instance of data pipelines step objects
 
